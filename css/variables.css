@@ -1,0 +1,25 @@
+:root{
+
+    --primary:#2563EB;
+    --secondary:#06B6D4;
+
+    --background:#08111F;
+    --surface:#111827;
+
+    --card:#182235;
+
+    --text:#F8FAFC;
+
+    --muted:#94A3B8;
+
+    --border:#243244;
+
+    --radius:18px;
+
+    --shadow:0 15px 40px rgba(0,0,0,.35);
+
+    --transition:.35s;
+
+    --container:1200px;
+
+}
